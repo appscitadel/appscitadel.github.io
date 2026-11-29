@@ -781,5 +781,31 @@
   "platforms": [
    "android"
   ]
+ },
+ {
+  "id": "liky",
+  "kind": "app",
+  "nameAr": "ليكي",
+  "nameEn": "Liky",
+  "taglineAr": "كل اللي تدوري عليه، بالمصري",
+  "descAr": "مقالات بالعامية المصرية عن الصحة والدورة والأمومة والجمال والموضة والنفسية والتغذية، ومتابعة الحمل أسبوع بأسبوع، ومعاني ٥٠٠ اسم، وتنسيق اللبس.",
+  "category": "أسلوب حياة",
+  "accent": "#6B3749",
+  "icon": "assets/apps/liky.webp",
+  "iconPng": "assets/apps/liky.png",
+  "package": "com.ofqventures.liky",
+  "play": "https://play.google.com/store/apps/details?id=com.ofqventures.liky",
+  "appStore": "",
+  "web": null,
+  "live": false,
+  "featured": false,
+  "order": 96,
+  "taglineEn": "Everything you look for, in Egyptian Arabic",
+  "descEn": "Egyptian-Arabic articles on health, periods, motherhood, beauty, fashion, wellbeing and nutrition, a week-by-week pregnancy tracker, 500 baby-name meanings and an outfit stylist.",
+  "categoryEn": "Lifestyle",
+  "glyph": "ل",
+  "platforms": [
+   "android"
+  ]
  }
 ]
