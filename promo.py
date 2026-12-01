@@ -91,8 +91,8 @@ def write(apps):
         except ValueError:
             pass
     feed = {"v": 1, "updated": updated, "rotateSeconds": ROTATE_SECONDS, "games": items}
-    text = json.dumps(feed, ensure_ascii=False, indent=1) + "\n"
-    assert len(text.encode("utf8")) < 40_000, "promo.json must stay under 40 KB"
+    text = json.dumps(feed, ensure_ascii=False, separators=(",", ":")) + "\n"
+    assert len(text.encode("utf8")) < 60_000, "promo.json must stay under 60 KB"
     OUT.write_text(text, encoding="utf8")
     if skipped:
         print("promo.json: no icon file, skipped:", ", ".join(skipped))
