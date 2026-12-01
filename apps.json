@@ -1187,7 +1187,7 @@
   "play": "https://play.google.com/store/apps/details?id=com.ofqventures.peelo",
   "appStore": "",
   "web": null,
-  "live": false,
+  "live": true,
   "featured": false,
   "order": 111,
   "taglineEn": "Peel the tape, sort the colors, 600 levels",
