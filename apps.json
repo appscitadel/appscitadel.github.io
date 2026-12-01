@@ -1171,5 +1171,31 @@
   "platforms": [
    "android"
   ]
+ },
+ {
+  "id": "peelo",
+  "kind": "game",
+  "nameAr": "PEELO",
+  "nameEn": "PEELO",
+  "taglineAr": "قشّر الشرايط وافرز الألوان، ٦٠٠ مرحلة",
+  "descAr": "قشّر شرايط اللزق الملونة من على الكرتونة وحط كل شريط في صندوق لونه، وافتح الكرتونة تطلعلك لعبة جديدة. ٦٠٠ مرحلة و١٢ عالم وتحدي يومي، من غير نت.",
+  "category": "ألغاز",
+  "accent": "#e2553f",
+  "icon": "assets/apps/peelo.webp",
+  "iconPng": "assets/apps/peelo.png",
+  "package": "com.ofqventures.peelo",
+  "play": "https://play.google.com/store/apps/details?id=com.ofqventures.peelo",
+  "appStore": "",
+  "web": null,
+  "live": false,
+  "featured": false,
+  "order": 111,
+  "taglineEn": "Peel the tape, sort the colors, 600 levels",
+  "descEn": "Peel colored tape off the carton, sort each roll into its box and unbox a new toy. 600 levels, 12 worlds and daily challenges, all offline.",
+  "categoryEn": "Puzzle",
+  "glyph": "P",
+  "platforms": [
+   "android"
+  ]
  }
 ]
