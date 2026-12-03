@@ -1197,5 +1197,57 @@
   "platforms": [
    "android"
   ]
+ },
+ {
+  "id": "arrix",
+  "kind": "game",
+  "nameAr": "ARRIX",
+  "nameEn": "ARRIX",
+  "taglineAr": "حرّك الأسهم واخرج بيها، ٦٠٠ مرحلة",
+  "descAr": "المس الأسهم المتعرّجة علشان تخرج من اللوحة في اتجاهها من غير ما تخبط في سهم تاني. ٦٠٠ مرحلة و١٢ عالم بقواعد جديدة وتحدي يومي، من غير نت.",
+  "category": "ألغاز",
+  "accent": "#2f9e6e",
+  "icon": "assets/apps/arrix.webp",
+  "iconPng": "assets/apps/arrix.png",
+  "package": "com.ofqventures.arrix",
+  "play": "https://play.google.com/store/apps/details?id=com.ofqventures.arrix",
+  "appStore": "",
+  "web": null,
+  "live": true,
+  "featured": false,
+  "order": 112,
+  "taglineEn": "Free every arrow, 600 levels",
+  "descEn": "Tap bent arrows so they slide off the board without crashing into each other. 600 levels, 12 worlds with new rules and daily challenges, all offline.",
+  "categoryEn": "Puzzle",
+  "glyph": "A",
+  "platforms": [
+   "android"
+  ]
+ },
+ {
+  "id": "kittoku",
+  "kind": "game",
+  "nameAr": "KITTOKU",
+  "nameEn": "KITTOKU",
+  "taglineAr": "لغز القطط: قطة في كل صف وعمود، ٩٠٠ مرحلة",
+  "descAr": "حط قطة واحدة في كل صف وعمود ومنطقة ملونة من غير ما قطتين يلمسوا بعض. ٩٠٠ مرحلة في ١٨ مجموعة ولغز يومي، من غير نت.",
+  "category": "ألغاز",
+  "accent": "#f08a24",
+  "icon": "assets/apps/kittoku.webp",
+  "iconPng": "assets/apps/kittoku.png",
+  "package": "com.ofqventures.kittoku",
+  "play": "https://play.google.com/store/apps/details?id=com.ofqventures.kittoku",
+  "appStore": "",
+  "web": null,
+  "live": true,
+  "featured": false,
+  "order": 113,
+  "taglineEn": "Cat logic puzzle, 900 levels",
+  "descEn": "Place one cat in every row, column and colour region so no two cats touch. 900 levels in 18 packs plus a daily puzzle, all offline.",
+  "categoryEn": "Puzzle",
+  "glyph": "K",
+  "platforms": [
+   "android"
+  ]
  }
 ]
